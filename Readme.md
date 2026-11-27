@@ -22,6 +22,14 @@ https://live.warthunder.com/contribution_agreement/?lang=ru
 
 Patch notes:
 --------------------------------------------------------------------------------------------------------
+27.11.2026 - Eagle's Shadow fmod project update
+----------------------------------
+
+Fmod Studio working version ha been changed to 2.02.26, due to a major bug found in 2.02.22 version. Fmod runtime libraries remain the same, 2.02.22 (just FYI, nothing to do with it).
+
+RWR/MAW unique sound events has been added, they can be found it aircraft/gui/, start with alarm_radar_ and alarm_launch_detected_
+
+-----------------------
 16.09.2026 - Sky Odyssey fmod project update
 ----------------------------------
 
